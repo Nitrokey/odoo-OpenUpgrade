@@ -6,6 +6,10 @@ to help the matching process
 renamed_modules = {
     # odoo
     "coupon": "loyalty",
+    "l10n_de_purchase": "l10n_din5008_purchase",
+    "l10n_de_repair": "l10n_din5008_repair",
+    "l10n_de_sale": "l10n_din5008_sale",
+    "l10n_de_stock": "l10n_din5008_stock",
     "payment_test": "payment_demo",
     "payment_transfer": "payment_custom",
     "pos_sale_gift_card": "pos_sale_loyalty",
